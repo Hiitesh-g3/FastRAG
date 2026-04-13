@@ -5,7 +5,7 @@
 [![Python Support](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue.svg)](https://pypi.org/project/rag-cachex/)
 [![CI Build Status](https://github.com/Utk-858/Context-aware-cashe/actions/workflows/ci.yml/badge.svg)](https://github.com/Utk-858/Context-aware-cashe/actions/workflows/ci.yml)
 
-RAGCache is a **context-aware, multi-level caching system** designed to accelerate and optimize Retrieval-Augmented Generation (RAG) pipelines. Unlike traditional exact-match KV caches, RAGCache utilizes semantic similarity, context stability validation, and user intent classification to safely reuse LLM responses while strictly preserving correctness.
+RAGCache is a **context-aware, multi-level caching system** designed to accelerate and optimize Retrieval-Augmented Generation (RAG) pipelines. Unlike traditional exact-match KV caches, RAGCache utilizes semantic similarity, context stability validation, and user intent classification to safely reuse LLM responses while strictly preserving correctness
 
 ---
 
