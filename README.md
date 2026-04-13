@@ -1,4 +1,4 @@
-# RAGCache
+# FastRAG
 
 [![PyPI Version](https://img.shields.io/badge/pypi-v0.1.2-blue.svg)](https://pypi.org/project/rag-cachex/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
