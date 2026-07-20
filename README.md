@@ -5,7 +5,7 @@
 [![Python Support](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue.svg)](https://pypi.org/project/rag-cachex/)
 [![CI Build Status](https://github.com/Utk-858/Context-aware-cashe/actions/workflows/ci.yml/badge.svg)](https://github.com/Utk-858/Context-aware-cashe/actions/workflows/ci.yml)
 
-RAGCache is a **context-aware, multi-level caching system** designed to accelerate and optimize Retrieval-Augmented Generation (RAG) pipelines. Unlike traditional exact-match KV caches, RAGCache utilizes semantic similarity, context stability validation, and user intent classification to safely reuse LLM responses while strictly preserving correctness
+FastRag is a **context-aware, multi-level caching system** designed to accelerate and optimize Retrieval-Augmented Generation (RAG) pipelines. Unlike traditional exact-match KV caches, FastRag utilizes semantic similarity, context stability validation, and user intent classification to safely reuse LLM responses while strictly preserving correctness
 
 ---
 
@@ -81,10 +81,10 @@ pip install rag-cachex
 Get running in less than 2 minutes using our high-level facade:
 
 ```python
-from rag_cache import RAGCache
+from rag_cache import FastRag
 
 # Initialize dual-layer cache facade
-cache = RAGCache()
+cache = FastRag()
 
 # Wrap your existing RAG execution function
 def query_rag_pipeline(query: str):
@@ -109,10 +109,10 @@ For more execution models and advanced configurations, see the [Quick Start Guid
 
 ## ⚙️ Configuration
 
-RAGCache supports configuration loading with the following precedence:
-1. **Keyword overrides** in constructor (e.g. `RAGCache(redis_url="...")`).
+FastRag supports configuration loading with the following precedence:
+1. **Keyword overrides** in constructor (e.g. `FastRag(redis_url="...")`).
 2. **Environment variables** (`REDIS_URL`, `L1_TTL`, `L2_TTL`, `SIMILARITY_THRESHOLD`).
-3. **YAML configuration file** (e.g. loaded via `RAGCache.from_config("config.yaml")`).
+3. **YAML configuration file** (e.g. loaded via `FastRag.from_config("config.yaml")`).
 4. **Built-in defaults**.
 
 See [config_example.yaml](file:///Users/utkarshbansal/Context-aware-cashe/examples/config_example.yaml) for a complete template configuration.
@@ -139,14 +139,14 @@ For details on namespacing strategies in Redis, see [Architecture Guide](file://
 
 ## 📊 Metrics & Telemetry
 
-RAGCache collects statistics out-of-the-box using Prometheus:
+FastRag collects statistics out-of-the-box using Prometheus:
 - Cache hit/miss split by L1 and L2 layers.
 - Operational latency histograms for Redis, FAISS, and Embeddings.
 - Eviction count and Redis memory usage.
 
 To enable the HTTP telemetry server, set the `prometheus_port` config parameter:
 ```python
-cache = RAGCache(prometheus_port=8000)
+cache = FastRag(prometheus_port=8000)
 ```
 Scrape metrics at `http://localhost:8000/metrics`. We provision pre-built Grafana dashboards under `config/grafana/dashboards`.
 
