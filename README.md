@@ -144,7 +144,7 @@ FastRag collects statistics out-of-the-box using Prometheus:
 - Operational latency histograms for Redis, FAISS, and Embeddings.
 - Eviction count and Redis memory usage.
 
-To enable the HTTP telemetry server, set the `prometheus_port` config parameter:
+To enable the HTTP telemetry server, set the `prometheus_port` config parameter :
 ```python
 cache = FastRag(prometheus_port=8000)
 ```
