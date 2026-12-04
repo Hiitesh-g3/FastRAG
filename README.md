@@ -3,7 +3,7 @@
 [![PyPI Version](https://img.shields.io/badge/pypi-v0.1.2-blue.svg)](https://pypi.org/project/rag-cachex/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python Support](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue.svg)](https://pypi.org/project/rag-cachex/)
-[![CI Build Status](https://github.com/Utk-858/Context-aware-cashe/actions/workflows/ci.yml/badge.svg)](https://github.com/Utk-858/Context-aware-cashe/actions/workflows/ci.yml)
+[![CI Build Status](https://github.com/Utk-858/FastRAG/actions/workflows/ci.yml/badge.svg)](https://github.com/Utk-858/FastRAG/actions/workflows/ci.yml)
 
 FastRag is a **context-aware, multi-level caching system** designed to accelerate and optimize Retrieval-Augmented Generation (RAG) pipelines. Unlike traditional exact-match KV caches, FastRag utilizes semantic similarity, context stability validation, and user intent classification to safely reuse LLM responses while strictly preserving correctness
 
@@ -49,7 +49,7 @@ FastRag is a **context-aware, multi-level caching system** designed to accelerat
                     └──────────────┘
 ```
 
-For a deep dive into caching layers and algorithms, read the [Architecture Guide](file:///Users/utkarshbansal/Context-aware-cashe/docs/architecture.md).
+For a deep dive into caching layers and algorithms, read the [Architecture Guide](file:///Users/hiitesh-g3/FastRAG/docs/architecture.md).
 
 ---
 
@@ -103,7 +103,7 @@ print(query_rag_pipeline("What is context-aware caching?"))
 print(query_rag_pipeline("Explain context-aware caching."))
 ```
 
-For more execution models and advanced configurations, see the [Quick Start Guide](file:///Users/utkarshbansal/Context-aware-cashe/docs/quickstart.md).
+For more execution models and advanced configurations, see the [Quick Start Guide](file:///Users/hiitesh-g3/FastRAG/docs/quickstart.md).
 
 ---
 
@@ -115,7 +115,7 @@ FastRag supports configuration loading with the following precedence:
 3. **YAML configuration file** (e.g. loaded via `FastRag.from_config("config.yaml")`).
 4. **Built-in defaults**.
 
-See [config_example.yaml](file:///Users/utkarshbansal/Context-aware-cashe/examples/config_example.yaml) for a complete template configuration.
+See [config_example.yaml](file:///Users/hiitesh-g3/FastRAG/examples/config_example.yaml) for a complete template configuration.
 
 ---
 
@@ -133,7 +133,7 @@ result = cache.run(
 )
 ```
 
-For details on namespacing strategies in Redis, see [Architecture Guide](file:///Users/utkarshbansal/Context-aware-cashe/docs/architecture.md).
+For details on namespacing strategies in Redis, see [Architecture Guide](file:///Users/hiitesh-g3/FastRAG/docs/architecture.md).
 
 ---
 
@@ -158,10 +158,7 @@ To optimize caching threshold parameters for your specific RAG datasets, run the
 ```bash
 python tools/calibration/calibrate.py
 ```
-This runs a threshold sweep to recommend optimal parameters under **Safety-First**, **Max F1**, and **Balanced** profiles. Read the [Benchmark Documentation](file:///Users/utkarshbansal/Context-aware-cashe/docs/benchmarks.md) for more details.
+This runs a threshold sweep to recommend optimal parameters under **Safety-First**, **Max F1**, and **Balanced** profiles. Read the [Benchmark Documentation](file:///Users/hiitesh-g3/FastRAG/docs/benchmarks.md) for more details.
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License. See [LICENSE](file:///Users/utkarshbansal/Context-aware-cashe/LICENSE) for details.
